@@ -92,7 +92,7 @@ PRODIGY_CS_01/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/PRODIGY_CS_01.git
+git clone https://github.com/sroyayan/PRODIGY_CS_01.git
 ```
 
 2. Navigate to the project directory:
